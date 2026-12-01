@@ -10,13 +10,19 @@ Cris Flores -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>R&K Food Trays</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Montserrat:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
-        <h2>R&K Food Trays</h2>
+        <a href="#home" class="brand">
+            <span class="brand-name">R&amp;K</span>
+            <span class="brand-sub">Food Trays</span>
+        </a>
 
         <nav>
             <a href="#home">Home</a>
@@ -25,24 +31,52 @@ Cris Flores -->
             <a href="#menu">Our Menu</a>
             <a href="#contact">Contact</a>
         </nav>
+
+        <a href="#contact" class="order-btn">Order Now</a>
     </header>
 
     <main>
 
         <section id="home" class="hero">
-            <div class="hero-text">
-                <h1>Delicious Food, Made for Every Occasion</h1>
-                <p>
-                    Make every celebration special with R&K Food Trays.
-                    Enjoy delicious and freshly prepared meals
-                    perfect for birthdays, family gatherings,
-                    and special occasions.
-                </p>
-                <a href="#menu" class="btn">View Our Menu</a>
+            <div class="hero-main">
+                <div class="hero-text">
+                    <h1>Made for<br>Every Occasion</h1>
+                    <p>
+                        Delicious, freshly prepared food trays for birthdays,
+                        family gatherings, and special occasions.
+                    </p>
+                    <a href="#menu" class="btn">View Our Menu <span aria-hidden="true">&rarr;</span></a>
+                </div>
+
+                <svg class="hero-badge" viewBox="0 0 160 160" aria-hidden="true">
+                    <path id="ring" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0" fill="none"/>
+                    <text><textPath href="#ring" textLength="384">FOOD MADE WITH LOVE &#183; R&amp;K FOOD TRAYS &#183;</textPath></text>
+                    <path class="heart" d="M80 100 C45 78 58 50 80 68 C102 50 115 78 80 100 Z"/>
+                </svg>
+
+                <div class="hero-image">
+                    <img src="assets/home.img.png" alt="R&amp;K food trays: crispy pork, chicken wings and fresh salad">
+                </div>
             </div>
 
-            <div class="hero-image">
-                <img src="assets/R&K%20Logo.png" alt="R&K Food Trays">
+            <div class="highlights-title">
+                <span>Best Sellers</span>
+                <a href="#gallery">See all &rarr;</a>
+            </div>
+
+            <div class="highlights">
+                <a href="#menu" class="highlight-card">
+                    <img src="assets/BestSeller3.jpg" alt="">
+                    <span><strong>Pork</strong><small>View menu &rarr;</small></span>
+                </a>
+                <a href="#menu" class="highlight-card">
+                    <img src="assets/BestSeller2.jpg" alt="">
+                    <span><strong>Chicken</strong><small>View menu &rarr;</small></span>
+                </a>
+                <a href="#gallery" class="highlight-card">
+                    <img src="assets/BestSeller1.jpg" alt="">
+                    <span><strong>Fresh Salad</strong><small>View gallery &rarr;</small></span>
+                </a>
             </div>
         </section>
 
@@ -51,13 +85,34 @@ Cris Flores -->
         </div>
 
         <section id="about" class="about">
-            <h2>About R&K Food Trays</h2>
-            <p>
-                R&K Food Trays is a home-based food business
-                located in Maramag, Bukidnon. We offer delicious
-                food trays for family gatherings, celebrations,
-                and special occasions through pickup and delivery.
-            </p>
+            <div class="about-main">
+                <figure class="about-image">
+                    <img src="assets/chef.jpg" alt="The chef of R&amp;K Food Trays">
+                    <figcaption>Chef Treevy at your service 👨‍🍳</figcaption>
+                </figure>
+
+                <div class="about-text">
+                    <h2>About R&amp;K<br>Food Trays</h2>
+                    <p>
+                        R&amp;K Food Trays is a home-based food business in Maramag, Bukidnon.
+                        We prepare delicious food trays for birthdays, family gatherings and
+                        other special occasions, so you can spend less time in the kitchen
+                        and more time with the people you love.
+                    </p>
+                    <p>
+                        From crispy pork to flavorful chicken and fresh salad, every tray is
+                        made to be shared. Pickup and delivery are available.
+                    </p>
+                    <p>Our chef is a graduate of the Culinary Institute of Cagayan de Oro.</p>
+                    <a href="#contact" class="btn">Order Now <span aria-hidden="true">&rarr;</span></a>
+                </div>
+            </div>
+
+            <div class="about-features">
+                <div><h3>Freshly Prepared</h3><p>Meals made for your celebration.</p></div>
+                <div><h3>Made for Sharing</h3><p>Trays for gatherings big and small.</p></div>
+                <div><h3>Pickup &amp; Delivery</h3><p>Choose what's convenient for you.</p></div>
+            </div>
         </section>
 
         <div class="section-break">
@@ -72,23 +127,60 @@ Cris Flores -->
 
             <div class="gallery-container">
                 <div class="gallery-card">
-                    <img src="assets/603950965_122109787383155367_9118482238667198905_n.jpg" alt="Food Tray 1">
+                    <button type="button" popovertarget="photo-1">
+                        <img src="assets/603950965_122109787383155367_9118482238667198905_n.jpg" alt="Food Tray 1">
+                    </button>
                 </div>
                 <div class="gallery-card">
-                    <img src="assets/607943827_122110663935155367_8431152102469609550_n.jpg" alt="Food Tray 2">
+                    <button type="button" popovertarget="photo-2">
+                        <img src="assets/607943827_122110663935155367_8431152102469609550_n.jpg" alt="Food Tray 2">
+                    </button>
                 </div>
                 <div class="gallery-card">
-                    <img src="assets/609195849_122110663743155367_3998017949041437782_n.jpg" alt="Food Tray 3">
+                    <button type="button" popovertarget="photo-3">
+                        <img src="assets/609195849_122110663743155367_3998017949041437782_n.jpg" alt="Food Tray 3">
+                    </button>
                 </div>
                 <div class="gallery-card">
-                    <img src="assets/613112414_122111834889155367_706815763102012664_n.jpg" alt="Food Tray 4">
+                    <button type="button" popovertarget="photo-4">
+                        <img src="assets/613112414_122111834889155367_706815763102012664_n.jpg" alt="Food Tray 4">
+                    </button>
                 </div>
                 <div class="gallery-card">
-                    <img src="assets/613212601_122111074089155367_3537484934719170778_n.jpg" alt="Food Tray 5">
+                    <button type="button" popovertarget="photo-5">
+                        <img src="assets/613212601_122111074089155367_3537484934719170778_n.jpg" alt="Food Tray 5">
+                    </button>
                 </div>
                 <div class="gallery-card">
-                    <img src="assets/e2312.jpg" alt="Food Tray 6">
+                    <button type="button" popovertarget="photo-6">
+                        <img src="assets/e2312.jpg" alt="Food Tray 6">
+                    </button>
                 </div>
+            </div>
+
+            <div class="photo-popup" id="photo-1" popover>
+                <button type="button" class="photo-close" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close image">&times;</button>
+                <img src="assets/603950965_122109787383155367_9118482238667198905_n.jpg" alt="Food Tray 1">
+            </div>
+            <div class="photo-popup" id="photo-2" popover>
+                <button type="button" class="photo-close" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close image">&times;</button>
+                <img src="assets/607943827_122110663935155367_8431152102469609550_n.jpg" alt="Food Tray 2">
+            </div>
+            <div class="photo-popup" id="photo-3" popover>
+                <button type="button" class="photo-close" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close image">&times;</button>
+                <img src="assets/609195849_122110663743155367_3998017949041437782_n.jpg" alt="Food Tray 3">
+            </div>
+            <div class="photo-popup" id="photo-4" popover>
+                <button type="button" class="photo-close" popovertarget="photo-4" popovertargetaction="hide" aria-label="Close image">&times;</button>
+                <img src="assets/613112414_122111834889155367_706815763102012664_n.jpg" alt="Food Tray 4">
+            </div>
+            <div class="photo-popup" id="photo-5" popover>
+                <button type="button" class="photo-close" popovertarget="photo-5" popovertargetaction="hide" aria-label="Close image">&times;</button>
+                <img src="assets/613212601_122111074089155367_3537484934719170778_n.jpg" alt="Food Tray 5">
+            </div>
+            <div class="photo-popup" id="photo-6" popover>
+                <button type="button" class="photo-close" popovertarget="photo-6" popovertargetaction="hide" aria-label="Close image">&times;</button>
+                <img src="assets/e2312.jpg" alt="Food Tray 6">
             </div>
         </section>
 
@@ -97,20 +189,666 @@ Cris Flores -->
         </div>
 
         <section id="menu" class="menu">
-            <h2>Our Menu</h2>
+            <p class="menu-label">&bull; Menu</p>
+            <h2>Discover Our Menu</h2>
             <p class="menu-description">
                 Explore our selection of delicious meals
                 perfect for every occasion.
             </p>
 
-            <div class="menu-container">
-                <div class="menu-card">
-                    <img src="assets/Menu1.jpg" alt="R&K Food Trays Menu - Chicken and Seafood">
-                </div>
-                <div class="menu-card">
-                    <img src="assets/Menu2.jpg" alt="R&K Food Trays Menu - Pork and Beef">
-                </div>
+            <div class="category-grid">
+                <button type="button" class="category-card" popovertarget="menu-pork">
+                    <img src="assets/cat-pork.jpg" alt="">
+                    <span>View Pork Menu &rarr;</span>
+                </button>
+                <button type="button" class="category-card" popovertarget="menu-beef">
+                    <img src="assets/cat-beef.jpg" alt="">
+                    <span>View Beef Menu &rarr;</span>
+                </button>
+                <button type="button" class="category-card" popovertarget="menu-chicken">
+                    <img src="assets/cat-chicken.jpg" alt="">
+                    <span>View Chicken Menu &rarr;</span>
+                </button>
+                <button type="button" class="category-card" popovertarget="menu-chicken-wings">
+                    <img src="assets/cat-chicken-wings.jpg" alt="">
+                    <span>View Chicken Wings Menu &rarr;</span>
+                </button>
+                <button type="button" class="category-card" popovertarget="menu-seafoods">
+                    <img src="assets/cat-seafoods.jpg" alt="">
+                    <span>View Seafoods Menu &rarr;</span>
+                </button>
+                <button type="button" class="category-card" popovertarget="menu-pasta-salad">
+                    <img src="assets/cat-pasta-salad.jpg" alt="">
+                    <span>View Pasta &amp; Salad Menu &rarr;</span>
+                </button>
+                <button type="button" class="category-card" popovertarget="menu-desserts">
+                    <img src="assets/cat-desserts.jpg" alt="">
+                    <span>View Desserts Menu &rarr;</span>
+                </button>
+                <button type="button" class="category-card" popovertarget="menu-snacks-sides">
+                    <img src="assets/cat-snacks-sides.jpg" alt="">
+                    <span>View Snacks &amp; Sides Menu &rarr;</span>
+                </button>
             </div>
+
+            <dialog class="menu-popup" id="menu-pork" popover aria-labelledby="title-pork">
+                <button type="button" class="popup-close" popovertarget="menu-pork" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-pork">Pork</h3>
+                <p class="menu-note">Good for 8–10 pax</p>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/crispy-pork-kare-kare.jpg" alt="Crispy Pork Kare-Kare">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Crispy Pork Kare-Kare</h4>
+                            <span class="dish-price">&#8369;1,099</span>
+                        </div>
+                        <p>Crispy pork in kare-kare sauce with vegetables.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/pork-lengua.jpg" alt="Pork Lengua">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Pork Lengua</h4>
+                            <span class="dish-price">&#8369;850</span>
+                        </div>
+                        <p>Tender pork in a creamy sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/crispy-dinakdakan.jpg" alt="Crispy Dinakdakan">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Crispy Dinakdakan</h4>
+                            <span class="dish-price">&#8369;950</span>
+                        </div>
+                        <p>A crispy take on an Ilocano favorite.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/sweet-and-sour-pork.jpg" alt="Sweet &amp; Sour Pork">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Sweet &amp; Sour Pork</h4>
+                            <span class="dish-price">&#8369;899</span>
+                        </div>
+                        <p>Pork in a sweet and tangy sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/lumpia-shanghai.jpg" alt="Lumpia Shanghai">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Lumpia Shanghai</h4>
+                            <span class="dish-price">&#8369;699</span>
+                        </div>
+                        <p>Crispy fried pork spring rolls.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/humba.jpg" alt="Humba">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Humba</h4>
+                            <span class="dish-price">&#8369;899</span>
+                        </div>
+                        <p>Braised pork, sweet and savory.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/pork-menudo.jpg" alt="Pork Menudo">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Pork Menudo</h4>
+                            <span class="dish-price">&#8369;899</span>
+                        </div>
+                        <p>Pork stew in tomato sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/crispy-pata.jpg" alt="Crispy Pata">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Crispy Pata</h4>
+                            <span class="dish-price">&#8369;950</span>
+                        </div>
+                        <p>Deep-fried pork leg with crispy skin.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/lechon-belly-3kg.jpg" alt="Lechon Belly (3kg)">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Lechon Belly (3kg)</h4>
+                            <span class="dish-price">&#8369;1,900</span>
+                        </div>
+                        <p>Roasted pork belly.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/bbq-pork-ribs.jpg" alt="BBQ Pork Ribs">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>BBQ Pork Ribs</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Ribs glazed in a sticky barbecue sauce.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
+            <dialog class="menu-popup" id="menu-beef" popover aria-labelledby="title-beef">
+                <button type="button" class="popup-close" popovertarget="menu-beef" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-beef">Beef</h3>
+                <p class="menu-note">Good for 8–10 pax</p>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/beef-kare-kare.jpg" alt="Beef Kare-Kare">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Beef Kare-Kare</h4>
+                            <span class="dish-price">&#8369;1,199</span>
+                        </div>
+                        <p>Beef in kare-kare sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/beef-steak.jpg" alt="Beef Steak">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Beef Steak</h4>
+                            <span class="dish-price">&#8369;1,150</span>
+                        </div>
+                        <p>Tender beef in a savory sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/braised-kimsi.jpg" alt="Braised Kimsi">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Braised Kimsi</h4>
+                            <span class="dish-price">&#8369;1,250</span>
+                        </div>
+                        <p>Slow-braised beef.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/beef-stroganoff.jpg" alt="Beef Stroganoff">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Beef Stroganoff</h4>
+                            <span class="dish-price">&#8369;1,199</span>
+                        </div>
+                        <p>Beef in a creamy sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/beef-caldereta.jpg" alt="Beef Caldereta">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Beef Caldereta</h4>
+                            <span class="dish-price">&#8369;1,100</span>
+                        </div>
+                        <p>Beef stew in a rich tomato sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/beef-stew.jpg" alt="Beef Stew">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Beef Stew</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Slow-cooked beef in a thick, savory sauce.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
+            <dialog class="menu-popup" id="menu-chicken" popover aria-labelledby="title-chicken">
+                <button type="button" class="popup-close" popovertarget="menu-chicken" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-chicken">Chicken</h3>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/rellenong-manok.jpg" alt="Rellenong Manok">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Rellenong Manok</h4>
+                            <span class="dish-price">&#8369;999</span>
+                        </div>
+                        <p>Roasted stuffed chicken.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/chicken-cordon-bleu.jpg" alt="Chicken Cordon Bleu">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Chicken Cordon Bleu</h4>
+                            <span class="dish-price">&#8369;899</span>
+                        </div>
+                        <p>Breaded chicken with a ham and cheese filling.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/chicken-curry.jpg" alt="Chicken Curry">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Chicken Curry</h4>
+                            <span class="dish-price">&#8369;799</span>
+                        </div>
+                        <p>Chicken in curry sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets\sweet-and-sour-chicken-hotshots.jpg" alt="Sweet &amp; Sour Hotshot">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Sweet &amp; Sour Hotshot</h4>
+                            <span class="dish-price">&#8369;799</span>
+                        </div>
+                        <p>Chicken bites in a sweet and tangy sauce.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
+            <dialog class="menu-popup" id="menu-chicken-wings" popover aria-labelledby="title-chicken-wings">
+                <button type="button" class="popup-close" popovertarget="menu-chicken-wings" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-chicken-wings">Chicken Wings</h3>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/buffalo-wings.jpg" alt="Buffalo Wings">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Buffalo Wings</h4>
+                            <span class="dish-price">&#8369;799</span>
+                        </div>
+                        <p>Wings in buffalo sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/honey-butter-wings.jpg" alt="Honey Butter Wings">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Honey Butter Wings</h4>
+                            <span class="dish-price">&#8369;799</span>
+                        </div>
+                        <p>Wings glazed with honey butter.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/salted-egg-wings.jpg" alt="Salted Egg Wings">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Salted Egg Wings</h4>
+                            <span class="dish-price">&#8369;799</span>
+                        </div>
+                        <p>Wings coated in salted egg sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/garlic-parmesan-wings.jpg" alt="Garlic Parmesan Wings">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Garlic Parmesan Wings</h4>
+                            <span class="dish-price">&#8369;799</span>
+                        </div>
+                        <p>Wings with garlic and parmesan.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/korean-wings.jpg" alt="Korean-Style Wings">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Korean-Style Wings</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Crispy wings in a sweet and spicy glaze with sesame.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
+            <dialog class="menu-popup" id="menu-seafoods" popover aria-labelledby="title-seafoods">
+                <button type="button" class="popup-close" popovertarget="menu-seafoods" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-seafoods">Seafoods</h3>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/mixed-seafood.jpg" alt="Mixed Seafood">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Mixed Seafood</h4>
+                            <span class="dish-price">&#8369;899</span>
+                        </div>
+                        <p>An assortment of seafood.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/squid-calamares-pritos.jpg" alt="Squid Calamares Pritos">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Squid Calamares Pritos</h4>
+                            <span class="dish-price">&#8369;750</span>
+                        </div>
+                        <p>Crispy fried squid.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/fish-fillet.jpg" alt="Fish Fillet">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Fish Fillet</h4>
+                            <span class="dish-price">&#8369;699</span>
+                        </div>
+                        <p>Fried fish fillet.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/rellenong-bangus.jpg" alt="Rellenong Bangus">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Rellenong Bangus</h4>
+                            <span class="dish-price">&#8369;450</span>
+                        </div>
+                        <p>Stuffed milkfish.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/buttered-shrimp.jpg" alt="Buttered Shrimp">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Buttered Shrimp</h4>
+                            <span class="dish-price">&#8369;899</span>
+                        </div>
+                        <p>Shrimp cooked in butter.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/sweet-and-sour-fish.jpg" alt="Sweet &amp; Sour Fish">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Sweet &amp; Sour Fish</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Whole fried fish in a sweet and tangy vegetable sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/crispy-fish-soy.jpg" alt="Crispy Fish in Soy Sauce">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Crispy Fish in Soy Sauce</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Whole crispy fish in a savory soy glaze.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/shrimp-tempura.jpg" alt="Shrimp Tempura">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Shrimp Tempura</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Crispy battered shrimp with dipping sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/mussels-shrimp-saute.jpg" alt="Mussels &amp; Shrimp">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Mussels &amp; Shrimp</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Mussels, shrimp and squid sauteed with lemon and scallions.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
+            <dialog class="menu-popup" id="menu-pasta-salad" popover aria-labelledby="title-pasta-salad">
+                <button type="button" class="popup-close" popovertarget="menu-pasta-salad" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-pasta-salad">Pasta &amp; Salad</h3>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/pasta-negra.jpg" alt="Pasta Negra">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Pasta Negra</h4>
+                            <span class="dish-price">&#8369;699</span>
+                        </div>
+                        <p>Black squid ink pasta.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/spaghetti.jpg" alt="Spaghetti">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Spaghetti</h4>
+                            <span class="dish-price">&#8369;750</span>
+                        </div>
+                        <p>Pasta in spaghetti sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/kani-salad.jpg" alt="Kani Salad">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Kani Salad</h4>
+                            <span class="dish-price">&#8369;550</span>
+                        </div>
+                        <p>Salad with crab sticks.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/mixed-greens.jpg" alt="Mixed Greens">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Mixed Greens</h4>
+                            <span class="dish-price">&#8369;450</span>
+                        </div>
+                        <p>Fresh salad greens.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/beef-lasagna.jpg" alt="Beef Lasagna">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Beef Lasagna</h4>
+                            <span class="dish-price">&#8369;1,050</span>
+                        </div>
+                        <p>Layered pasta with beef and cheese.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/potato-salad.jpg" alt="Potato Salad">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Potato Salad</h4>
+                            <span class="dish-price">&#8369;650</span>
+                        </div>
+                        <p>Creamy potato salad.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/pancit-palabok.jpg" alt="Pancit Palabok">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Pancit Palabok</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Noodles in a rich shrimp sauce with egg, shrimp and crushed chicharon.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/baked-macaroni.jpg" alt="Baked Macaroni">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Baked Macaroni</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Macaroni baked with a golden cheese topping.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
+            <dialog class="menu-popup" id="menu-desserts" popover aria-labelledby="title-desserts">
+                <button type="button" class="popup-close" popovertarget="menu-desserts" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-desserts">Desserts</h3>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/watermelon-mango-sago.jpg" alt="Watermelon-Mango Sago">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Watermelon-Mango Sago</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Watermelon and mango in sweet creamy milk.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/banana-sago.jpg" alt="Banana &amp; Sago">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Banana &amp; Sago</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Sweet banana and sago pearls in creamy coconut milk.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/creamy-fruit-salad.jpg" alt="Creamy Fruit Salad">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Creamy Fruit Salad</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Apples and grapes in a sweet creamy dressing.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/fruit-platter.jpg" alt="Fruit Platter">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Fruit Platter</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Fresh sliced watermelon, melon and grapes.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/waffles.jpg" alt="Waffles">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Waffles</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Freshly made waffles.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/mini-pancakes.jpg" alt="Mini Pancakes">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Mini Pancakes</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Soft, fluffy mini pancakes.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/brownies.jpg" alt="Brownies">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Brownies</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Fudgy brownies topped with sliced almonds.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
+            <dialog class="menu-popup" id="menu-snacks-sides" popover aria-labelledby="title-snacks-sides">
+                <button type="button" class="popup-close" popovertarget="menu-snacks-sides" popovertargetaction="hide" aria-label="Close menu">&times;</button>
+                <h3 class="menu-category" id="title-snacks-sides">Snacks &amp; Sides</h3>
+                <div class="dish-grid">
+                <article class="dish-card">
+                    <img src="assets/croquettes.jpg" alt="Croquettes">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Croquettes</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Crispy golden croquettes with dip.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/mini-tacos.jpg" alt="Mini Tacos">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Mini Tacos</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Mini tacos with seasoned beef, vegetables and cheese.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/chicken-wraps.jpg" alt="Chicken Wraps">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Chicken Wraps</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Grilled wraps and quesadilla wedges.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/seasoned-fries.jpg" alt="Seasoned Fries">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Seasoned Fries</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Crispy fries with a savory seasoning.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/fresh-crepe-rolls.jpg" alt="Fresh Crepe Rolls">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Fresh Crepe Rolls</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Soft crepe rolls with fresh filling and lettuce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/crab-avocado-bake.jpg" alt="Crab &amp; Avocado Bake">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Crab &amp; Avocado Bake</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Baked crab and potato topped with avocado and creamy sauce.</p>
+                    </div>
+                </article>
+                <article class="dish-card">
+                    <img src="assets/cheesy-corn-bake.jpg" alt="Cheesy Corn Bake">
+                    <div class="dish-info">
+                        <div class="dish-top">
+                            <h4>Cheesy Corn Bake</h4>
+                            <span class="dish-price">Ask for price</span>
+                        </div>
+                        <p>Creamy corn bake topped with cheese.</p>
+                    </div>
+                </article>
+                </div>
+            </dialog>
+
         </section>
 
         <div class="section-break">
@@ -119,11 +857,22 @@ Cris Flores -->
 
         <section id="contact" class="contact">
             <h2>Contact Us</h2>
-            <p>Location: Maramag, Bukidnon</p>
-            <p>Orders: Pickup and Delivery Available</p>
-            <p>Contact Number: 0997-180-7769</p>
-            <p><a href="https://web.facebook.com/profile.php?id=61584661018475" target="_blank">Facebook: R&K Food Trays</a></p>
-            <p><a href="mailto:ezekiahbags66@gmail.com">Send us an email</a></p>
+            <p class="contact-intro">
+                Planning a birthday, family gathering or special celebration?
+                Call us or send a message on Facebook to ask about our food trays.
+                Pickup and delivery are available in Maramag, Bukidnon.
+            </p>
+
+            <div class="contact-box">
+                <a href="tel:+639971807769" class="contact-card">
+                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <span>0997-180-7769</span>
+                </a>
+                <a href="https://web.facebook.com/profile.php?id=61584661018475" class="contact-card" target="_blank" rel="noopener">
+                    <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+                    <span>Facebook</span>
+                </a>
+            </div>
         </section>
 
     </main>
@@ -131,13 +880,6 @@ Cris Flores -->
     <footer>
         <p> 2026 R&K Food Trays. All Rights Reserved.</p>
     </footer>
-
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
-        <button class="lightbox-close" id="lightbox-close" aria-label="Close image">&times;</button>
-        <img id="lightbox-img" src="" alt="">
-    </div>
-
-    <script src="script.js"></script>
 </body>
 
 </html>
