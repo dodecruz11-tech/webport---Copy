@@ -1,8 +1,3 @@
-<!-- 
- Hardy Tendido
-Christian Bagnol
-Ian Kenneth Nanagad
-Cris Flores -->
 <!DOCTYPE html>
 <html lang="en">
 
@@ -27,7 +22,7 @@ Cris Flores -->
         <nav>
             <a href="#home">Home</a>
             <a href="#about">About</a>
-            <a href="#gallery">Gallery</a>
+            <a href="#gallery">Best Seller</a>
             <a href="#menu">Our Menu</a>
             <a href="#contact">Contact</a>
         </nav>
@@ -38,6 +33,9 @@ Cris Flores -->
     <main>
 
         <section id="home" class="hero">
+            <!-- Home background photo: put home-bg.jpg inside the assets folder -->
+            <img class="hero-bg" src="assets/homebackground.png" alt="R&amp;K food trays: chicken wings, crispy pork kare-kare, pasta negra and fresh salad">
+
             <div class="hero-main">
                 <div class="hero-text">
                     <h1>Made for<br>Every Occasion</h1>
@@ -47,36 +45,6 @@ Cris Flores -->
                     </p>
                     <a href="#menu" class="btn">View Our Menu <span aria-hidden="true">&rarr;</span></a>
                 </div>
-
-                <svg class="hero-badge" viewBox="0 0 160 160" aria-hidden="true">
-                    <path id="ring" d="M80,80 m-62,0 a62,62 0 1,1 124,0 a62,62 0 1,1 -124,0" fill="none"/>
-                    <text><textPath href="#ring" textLength="384">FOOD MADE WITH LOVE &#183; R&amp;K FOOD TRAYS &#183;</textPath></text>
-                    <path class="heart" d="M80 100 C45 78 58 50 80 68 C102 50 115 78 80 100 Z"/>
-                </svg>
-
-                <div class="hero-image">
-                    <img src="assets/home.img.png" alt="R&amp;K food trays: crispy pork, chicken wings and fresh salad">
-                </div>
-            </div>
-
-            <div class="highlights-title">
-                <span>Best Sellers</span>
-                <a href="#gallery">See all &rarr;</a>
-            </div>
-
-            <div class="highlights">
-                <a href="#menu" class="highlight-card">
-                    <img src="assets/BestSeller3.jpg" alt="">
-                    <span><strong>Pork</strong><small>View menu &rarr;</small></span>
-                </a>
-                <a href="#menu" class="highlight-card">
-                    <img src="assets/BestSeller2.jpg" alt="">
-                    <span><strong>Chicken</strong><small>View menu &rarr;</small></span>
-                </a>
-                <a href="#gallery" class="highlight-card">
-                    <img src="assets/BestSeller1.jpg" alt="">
-                    <span><strong>Fresh Salad</strong><small>View gallery &rarr;</small></span>
-                </a>
             </div>
         </section>
 
@@ -85,6 +53,8 @@ Cris Flores -->
         </div>
 
         <section id="about" class="about">
+            <!-- corner picture: change the file name in src -->
+            <img class="plate plate-about" src="assets/pasta-negra.jpg" alt="">
             <div class="about-main">
                 <figure class="about-image">
                     <img src="assets/chef.jpg" alt="The chef of R&amp;K Food Trays">
@@ -107,12 +77,6 @@ Cris Flores -->
                     <a href="#contact" class="btn">Order Now <span aria-hidden="true">&rarr;</span></a>
                 </div>
             </div>
-
-            <div class="about-features">
-                <div><h3>Freshly Prepared</h3><p>Meals made for your celebration.</p></div>
-                <div><h3>Made for Sharing</h3><p>Trays for gatherings big and small.</p></div>
-                <div><h3>Pickup &amp; Delivery</h3><p>Choose what's convenient for you.</p></div>
-            </div>
         </section>
 
         <div class="section-break">
@@ -120,67 +84,184 @@ Cris Flores -->
         </div>
 
         <section id="gallery" class="gallery">
-            <h2>Food Gallery</h2>
+            <!-- corner picture: change the file name in src -->
+            <img class="plate plate-gallery-left" src="assets/buffalo-wings.jpg" alt="">
+            <img class="plate plate-gallery-right" src="assets/rellenong-manok.jpg" alt="">
+            <h2>Best Seller</h2>
             <p class="gallery-description">
-                A glimpse of our freshly prepared and delicious meals.
+                Our most loved food trays.
             </p>
 
             <div class="gallery-container">
-                <div class="gallery-card">
+            <div class="gallery-row">
+                <div class="gallery-card" style="--ratio: 0.5625">
                     <button type="button" popovertarget="photo-1">
-                        <img src="assets/603950965_122109787383155367_9118482238667198905_n.jpg" alt="Food Tray 1">
+                        <img src="assets/korean-wings-best-seller.jpg" alt="Korean-style wings" width="1125" height="2000">
                     </button>
+                    <div class="gallery-caption">
+                        <small>Chicken Wings</small>
+                        <h3>Korean-Style Wings</h3>
+                        <span>799</span>
+                    </div>
                 </div>
-                <div class="gallery-card">
+                <div class="gallery-card" style="--ratio: 0.5625">
                     <button type="button" popovertarget="photo-2">
-                        <img src="assets/607943827_122110663935155367_8431152102469609550_n.jpg" alt="Food Tray 2">
+                        <img src="assets/crispy-pork-karekare-best-seller.jpg" alt="Crispy pork kare-kare" width="1125" height="2000">
                     </button>
+                    <div class="gallery-caption">
+                        <small>Pork</small>
+                        <h3>Crispy Pork Kare-Kare</h3>
+                        <span>&#8369;1,099</span>
+                    </div>
                 </div>
-                <div class="gallery-card">
+                <div class="gallery-card" style="--ratio: 0.5625">
                     <button type="button" popovertarget="photo-3">
-                        <img src="assets/609195849_122110663743155367_3998017949041437782_n.jpg" alt="Food Tray 3">
+                        <img src="assets/beef-kare-kare-best-seller.jpg" alt="Kare-kare tray" width="1125" height="2000">
                     </button>
+                    <div class="gallery-caption">
+                        <small>Beef</small>
+                        <h3>Beef Kare-Kare</h3>
+                        <span>&#8369;1,199</span>
+                    </div>
                 </div>
-                <div class="gallery-card">
+            </div>
+            <div class="gallery-row">
+                <div class="gallery-card" style="--ratio: 1.0502">
                     <button type="button" popovertarget="photo-4">
-                        <img src="assets/613112414_122111834889155367_706815763102012664_n.jpg" alt="Food Tray 4">
+                        <img src="assets/buffalo-wings.jpg" alt="Buffalo wings" width="900" height="857">
                     </button>
+                    <div class="gallery-caption">
+                        <small>Chicken Wings</small>
+                        <h3>Buffalo Wings</h3>
+                        <span>&#8369;799</span>
+                    </div>
                 </div>
-                <div class="gallery-card">
+                <div class="gallery-card" style="--ratio: 1.2784">
                     <button type="button" popovertarget="photo-5">
-                        <img src="assets/613212601_122111074089155367_3537484934719170778_n.jpg" alt="Food Tray 5">
+                        <img src="assets/pasta-negra.jpg" alt="Pasta negra" width="900" height="704">
                     </button>
+                    <div class="gallery-caption">
+                        <small>Pasta</small>
+                        <h3>Pasta Negra</h3>
+                        <span>&#8369;699</span>
+                    </div>
                 </div>
-                <div class="gallery-card">
+                <div class="gallery-card" style="--ratio: 1.0000">
                     <button type="button" popovertarget="photo-6">
-                        <img src="assets/e2312.jpg" alt="Food Tray 6">
+                        <img src="assets/rellenong-manok.jpg" alt="Rellenong manok" width="900" height="900">
                     </button>
+                    <div class="gallery-caption">
+                        <small>Chicken</small>
+                        <h3>Rellenong Manok</h3>
+                        <span>&#8369;999</span>
+                    </div>
                 </div>
+            </div>
             </div>
 
-            <div class="photo-popup" id="photo-1" popover>
-                <button type="button" class="photo-close" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close image">&times;</button>
-                <img src="assets/603950965_122109787383155367_9118482238667198905_n.jpg" alt="Food Tray 1">
+            <div class="photo-popup" id="photo-1" popover aria-labelledby="photo-1-title">
+                <button type="button" class="photo-close" popovertarget="photo-1" popovertargetaction="hide" aria-label="Close details">&times;</button>
+                <div class="photo-card">
+                    <div class="photo-media">
+                        <img src="assets/korean-wings-best-seller.jpg" alt="Korean-style wings">
+                    </div>
+                    <div class="photo-details">
+                        <small>Chicken Wings</small>
+                        <h3 id="photo-1-title">Korean-Style Wings</h3>
+                        <p class="photo-price">799</p>
+                        <p class="photo-desc">Crispy chicken wings coated in a sweet and spicy glaze and finished with sesame seeds.</p>
+                        <ul class="photo-tags">
+                            <li>Pickup &amp; delivery</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div class="photo-popup" id="photo-2" popover>
-                <button type="button" class="photo-close" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close image">&times;</button>
-                <img src="assets/607943827_122110663935155367_8431152102469609550_n.jpg" alt="Food Tray 2">
+            <div class="photo-popup" id="photo-2" popover aria-labelledby="photo-2-title">
+                <button type="button" class="photo-close" popovertarget="photo-2" popovertargetaction="hide" aria-label="Close details">&times;</button>
+                <div class="photo-card">
+                    <div class="photo-media">
+                        <img src="assets/crispy-pork-karekare-best-seller.jpg" alt="Crispy pork kare-kare">
+                    </div>
+                    <div class="photo-details">
+                        <small>Pork</small>
+                        <h3 id="photo-2-title">Crispy Pork Kare-Kare</h3>
+                        <p class="photo-price">&#8369;1,099</p>
+                        <p class="photo-desc">Crispy pork served in rich kare-kare sauce with vegetables. A Filipino classic made to be shared.</p>
+                        <ul class="photo-tags">
+                            <li>Good for 8–10 pax</li>
+                            <li>Pickup &amp; delivery</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div class="photo-popup" id="photo-3" popover>
-                <button type="button" class="photo-close" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close image">&times;</button>
-                <img src="assets/609195849_122110663743155367_3998017949041437782_n.jpg" alt="Food Tray 3">
+            <div class="photo-popup" id="photo-3" popover aria-labelledby="photo-3-title">
+                <button type="button" class="photo-close" popovertarget="photo-3" popovertargetaction="hide" aria-label="Close details">&times;</button>
+                <div class="photo-card">
+                    <div class="photo-media">
+                        <img src="assets/beef-kare-kare-best-seller.jpg" alt="Beef kare-kare">
+                    </div>
+                    <div class="photo-details">
+                        <small>Beef</small>
+                        <h3 id="photo-3-title">Beef Kare-Kare</h3>
+                        <p class="photo-price">&#8369;1,199</p>
+                        <p class="photo-desc">Beef in rich kare-kare sauce, served with vegetables.</p>
+                        <ul class="photo-tags">
+                            <li>Good for 8–10 pax</li>
+                            <li>Pickup &amp; delivery</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div class="photo-popup" id="photo-4" popover>
-                <button type="button" class="photo-close" popovertarget="photo-4" popovertargetaction="hide" aria-label="Close image">&times;</button>
-                <img src="assets/613112414_122111834889155367_706815763102012664_n.jpg" alt="Food Tray 4">
+            <div class="photo-popup" id="photo-4" popover aria-labelledby="photo-4-title">
+                <button type="button" class="photo-close" popovertarget="photo-4" popovertargetaction="hide" aria-label="Close details">&times;</button>
+                <div class="photo-card">
+                    <div class="photo-media">
+                        <img src="assets/buffalo-wings.jpg" alt="Buffalo wings">
+                    </div>
+                    <div class="photo-details">
+                        <small>Chicken Wings</small>
+                        <h3 id="photo-4-title">Buffalo Wings</h3>
+                        <p class="photo-price">&#8369;799</p>
+                        <p class="photo-desc">Chicken wings tossed in classic buffalo sauce, served with a creamy dip.</p>
+                        <ul class="photo-tags">
+                            <li>Pickup &amp; delivery</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div class="photo-popup" id="photo-5" popover>
-                <button type="button" class="photo-close" popovertarget="photo-5" popovertargetaction="hide" aria-label="Close image">&times;</button>
-                <img src="assets/613212601_122111074089155367_3537484934719170778_n.jpg" alt="Food Tray 5">
+            <div class="photo-popup" id="photo-5" popover aria-labelledby="photo-5-title">
+                <button type="button" class="photo-close" popovertarget="photo-5" popovertargetaction="hide" aria-label="Close details">&times;</button>
+                <div class="photo-card">
+                    <div class="photo-media">
+                        <img src="assets/pasta-negra.jpg" alt="Pasta negra">
+                    </div>
+                    <div class="photo-details">
+                        <small>Pasta</small>
+                        <h3 id="photo-5-title">Pasta Negra</h3>
+                        <p class="photo-price">&#8369;699</p>
+                        <p class="photo-desc">Black squid ink pasta topped with seafood.</p>
+                        <ul class="photo-tags">
+                            <li>Pickup &amp; delivery</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
-            <div class="photo-popup" id="photo-6" popover>
-                <button type="button" class="photo-close" popovertarget="photo-6" popovertargetaction="hide" aria-label="Close image">&times;</button>
-                <img src="assets/e2312.jpg" alt="Food Tray 6">
+            <div class="photo-popup" id="photo-6" popover aria-labelledby="photo-6-title">
+                <button type="button" class="photo-close" popovertarget="photo-6" popovertargetaction="hide" aria-label="Close details">&times;</button>
+                <div class="photo-card">
+                    <div class="photo-media">
+                        <img src="assets/rellenong-manok.jpg" alt="Rellenong manok">
+                    </div>
+                    <div class="photo-details">
+                        <small>Chicken</small>
+                        <h3 id="photo-6-title">Rellenong Manok</h3>
+                        <p class="photo-price">&#8369;999</p>
+                        <p class="photo-desc">Roasted stuffed chicken with a savory filling, perfect for celebrations.</p>
+                        <ul class="photo-tags">
+                            <li>Pickup &amp; delivery</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -189,6 +270,8 @@ Cris Flores -->
         </div>
 
         <section id="menu" class="menu">
+            <!-- corner picture: change the file name in src -->
+            <img class="plate plate-menu" src="assets/crispy-pork-kare-kare.jpg" alt="">
             <p class="menu-label">&bull; Menu</p>
             <h2>Discover Our Menu</h2>
             <p class="menu-description">
@@ -327,7 +410,7 @@ Cris Flores -->
                     </div>
                 </article>
                 <article class="dish-card">
-                    <img src="assets/bbq-pork-ribs.jpg" alt="BBQ Pork Ribs">
+                    <img src="assets/bbq-pork-ribs.webp" alt="BBQ Pork Ribs">
                     <div class="dish-info">
                         <div class="dish-top">
                             <h4>BBQ Pork Ribs</h4>
@@ -442,7 +525,7 @@ Cris Flores -->
                     </div>
                 </article>
                 <article class="dish-card">
-                    <img src="assets\sweet-and-sour-chicken-hotshots.jpg" alt="Sweet &amp; Sour Hotshot">
+                    <img src="assets/sweet-and-sour-hotshot.webp" alt="Sweet &amp; Sour Hotshot">
                     <div class="dish-info">
                         <div class="dish-top">
                             <h4>Sweet &amp; Sour Hotshot</h4>
@@ -503,7 +586,7 @@ Cris Flores -->
                     <div class="dish-info">
                         <div class="dish-top">
                             <h4>Korean-Style Wings</h4>
-                            <span class="dish-price">Ask for price</span>
+                            <span class="dish-price">799</span>
                         </div>
                         <p>Crispy wings in a sweet and spicy glaze with sesame.</p>
                     </div>
@@ -556,7 +639,7 @@ Cris Flores -->
                     </div>
                 </article>
                 <article class="dish-card">
-                    <img src="assets/buttered-shrimp.jpg" alt="Buttered Shrimp">
+                    <img src="assets/buttered-shrimp.webp" alt="Buttered Shrimp">
                     <div class="dish-info">
                         <div class="dish-top">
                             <h4>Buttered Shrimp</h4>
@@ -856,30 +939,46 @@ Cris Flores -->
         </div>
 
         <section id="contact" class="contact">
-            <h2>Contact Us</h2>
+            <h2>Get in Touch</h2>
             <p class="contact-intro">
                 Planning a birthday, family gathering or special celebration?
-                Call us or send a message on Facebook to ask about our food trays.
-                Pickup and delivery are available in Maramag, Bukidnon.
+                Call us or send us a message to ask about our food trays.
             </p>
 
-            <div class="contact-box">
-                <a href="tel:+639971807769" class="contact-card">
-                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
-                    <span>0997-180-7769</span>
-                </a>
-                <a href="https://web.facebook.com/profile.php?id=61584661018475" class="contact-card" target="_blank" rel="noopener">
-                    <i class="fa-brands fa-facebook" aria-hidden="true"></i>
-                    <span>Facebook</span>
-                </a>
+            <div class="contact-columns">
+                <div class="contact-column">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+                    <h3>Address</h3>
+                    <p><strong>R&amp;K Food Trays</strong><br>Maramag, Bukidnon</p>
+                </div>
+
+                <div class="contact-column">
+                    <div class="contact-icon"><i class="fa-solid fa-truck" aria-hidden="true"></i></div>
+                    <h3>Orders</h3>
+                    <p><strong>Pickup and Delivery</strong><br>Available in Maramag, Bukidnon</p>
+                </div>
+
+                <div class="contact-column">
+                    <div class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+                    <h3>Phone</h3>
+                    <p><strong>Call us</strong><br><a href="tel:+639971807769">0997-180-7769</a></p>
+                </div>
+
+                <div class="contact-column">
+                    <div class="contact-icon"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></div>
+                    <h3>Facebook</h3>
+                    <p><strong>Send us a message</strong><br>
+                    R&amp;K Food Trays<a href="https://web.facebook.com/profile.php?id=61584661018475" target="_blank" rel="noopener noreferrer">Visit our page</a></p>
+                </div>
             </div>
         </section>
 
     </main>
 
     <footer>
-        <p> 2026 R&K Food Trays. All Rights Reserved.</p>
+        <p>&copy; 2026 R&amp;K Food Trays. All Rights Reserved.</p>
     </footer>
+
 </body>
 
 </html>
